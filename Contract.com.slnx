@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Contract.com/Contract.com.csproj" />
+  <Project Path="DataAccessLayer/DataAccessLayer.csproj" />
+</Solution>
